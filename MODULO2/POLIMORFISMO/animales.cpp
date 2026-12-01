@@ -30,7 +30,7 @@ public:
     Perro(string n) : Animal(n) {}
 
     string hablar() override {
-        return "Guau";
+        return "Guau Guau";
     }
 };
 
@@ -40,7 +40,7 @@ public:
     Gato(string n) : Animal(n) {}
 
     string hablar() override {
-        return "Miau";
+        return "Miau Miau";
     }
 };
 
@@ -50,7 +50,7 @@ public:
     Vaca(string n) : Animal(n) {}
 
     string hablar() override {
-        return "Muu";
+        return "Muuuuu";
     }
 };
 
@@ -60,7 +60,7 @@ public:
     Pato(string n) : Animal(n) {}
 
     string hablar() override {
-        return "Cuac";
+        return "Cuac Cuac";
     }
 };
 
