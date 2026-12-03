@@ -30,7 +30,7 @@ libros = [{"titulo": "Redes", "disponible": True},
 
 opc = ""
 while opc != 0:
-    opc = int(input("Elija una opcion: 1. ver 2. prestar 0.salir"))
+    opc = int(input("Elija una opcion: 1. ver 2. prestar 0.salir "))
 
     if opc == 1:
         for lib in libros:
