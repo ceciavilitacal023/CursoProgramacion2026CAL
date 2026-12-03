@@ -1,6 +1,6 @@
 """
 Proyecto final del Modulo 2 - Terminar la biblioteca
-
+Autor: Cecilia Avila
 Biblioteca con libros fisicos y digitales.
 El usuario puede consultar, prestar y devolver libros
 seleccionandolos por numero.
